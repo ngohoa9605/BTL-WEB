@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mộc Nhiên | Giỏ hàng</title>
+    <link rel="stylesheet" href="../CSS/style.css" />
+    <script src="../JS/giohang.js" defer></script>
+	<style>
+        table { font-size: 20px;width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+        img { width: 80px; }
+        button { padding: 5px 10px; }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+	<nav class="nav main-nav">
+	    <div class="nav-container">
+		<div class="header-actions">
+			<a href="GioHang.html"><button class="btn" id="cart-btn">Giỏ Hàng</button></a>
+			<a href="DangNhap.html"><button class="btn" id="account">Đăng nhập</button></a>
+		</div>
+		<ul>
+			<li><a href="TrangChu.html">Trang chủ</a></li>
+			<li><a href="DanhMucSanPham.html">Danh mục sản phẩm</a></li>
+			<li><a href="GioiThieu.html">Giới thiệu</a></li>
+		</ul>
+        </div>
+	</nav>
+	<h1 class="band-name">MỘC NHIÊN</h1>
+    </header>
+
+<h1 class="section-header">Giỏ hàng của bạn</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>Hình ảnh</th>
+            <th>Tên sản phẩm</th>
+            <th>Giá</th>
+            <th>Số lượng</th>
+            <th>Thành tiền</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody id="cart-table-body">
+        <!-- Dữ liệu giỏ hàng sẽ được thêm vào đây bằng JS -->
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="4" style="text-align: right"><strong>Tổng cộng:</strong></td> <!-- Ô này chiếm 4 cột đầu tiên, căn phải và hiển thị “Tổng cộng:” -->
+            <td id="total-price"><strong>0đ</strong></td>
+            <td></td>
+        </tr>
+    </tfoot>
+</table>
+
+<!-- Nút thanh toán -->
+<div>
+    <button class="btn btn-more" onclick="checkout()">Thanh toán</button>
+</div>
+
+<footer class="main-footer" id="contact">
+	<div class="container main-footer-container">
+		<h3 class="section-header">MỘC NHIÊN</h3>
+		<div class="footer-contact">
+			<h2><u>Liên hệ</u></h2>
+			<p>Địa chỉ: 79 Hồ Tùng Mậu, Mai Dịch, Cầu Giấy, Hà Nội</p>
+			<p>Số điện thoại: 0123 456 789</p>
+			<p>Email: MocNhien2025@gmail.com</p>
+		</div>
+		<ul class="nav footer-nav">
+			<li>
+				<a href="https://tiktok.com" target="_blank">
+				<img src="../image/TikTok logo.png">
+				</a>
+			</li>
+			<li>
+				<a href="https://facebook.com" target="_blank">
+				<img src="../image/Facebook logo.png">
+				</a>
+			</li>
+			<li>
+				<a href="https://instagram.com" target="_blank">
+				<img src="../image/Instagram logo.png">
+				</a>
+			</li>
+		</ul>
+	</div>
+	<p style="text-align: center; margin: 10px">&copy; 2025 MocNhien. All rights reserved.</p>	
+</footer>
+</body>
+</html>

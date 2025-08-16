@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url("../image/nen.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    width: 40%;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+        }
+
+h2 {
+    text-align: center;
+    color: #CD853F;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.form-group {
+    margin-bottom: 10px;
+    margin-top: 20px;   
+        }
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 6px;
+    font-weight: 600;
+    color: #000000;
+}
+
+input, select {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #b9b9b9;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+
+.total-price {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 20px;
+            text-align: right;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #ffb950;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.submit-btn:hover {
+    background-color: #2A95BF;
+}

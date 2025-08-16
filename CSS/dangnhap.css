@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("../image/nen.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.register-form {
+    background-color: white;
+    padding: 30px 50px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(128, 126, 126, 0.5);
+    width: 400px;
+    text-align: center;
+}
+
+.register-form h2 {
+    color: #CD853F;
+    font-size: 40px;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.register-form input {
+    display: block; /*luôn chiếm hết chiều ngang, tự động xuống dòng.*/
+    width: 100%;
+    padding: 10px;
+    margin: 20px 0px;
+    background-color: #FFFFFF;
+    border: 0.5px solid #8b8b8b;
+    border-radius: 5px;
+    color: #222222;
+    font-size: 17px;
+}
+
+.register-form button {
+    width: 300px;
+    padding: 10px;
+    background-color: #ffb950;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer; /*Thay đổi con trỏ*/
+    margin: 15px;
+}
+
+.register-form button:hover {
+    background-color: #2A95BF;
+}
+
+.register-form p {
+    color: black;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.register-form a {
+    color: red;
+    font-size: 20px;
+    text-decoration: none;
+}

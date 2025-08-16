@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Đăng nhập</title>
+    <link rel="stylesheet" href="../CSS/dangnhap.css"/>
+</head>
+<body>
+    <div class="container"> <!-- Thẻ div bao bọc toàn bộ form đăng nhập -->
+        <form class="register-form"> <!-- Form đăng nhập, có class để dễ dàng truy vấn -->
+            <h2>ĐĂNG NHẬP</h2> <!-- Tiêu đề của form -->
+            <input type="email" placeholder="Email" id="email" required> <!-- Ô nhập email, bắt buộc nhập -->
+            <input type="password" placeholder="Mật khẩu" id="password" required> <!-- Ô nhập mật khẩu, bắt buộc nhập -->
+            <button type="submit" id="button"> Đăng nhập</button> <!-- Nút đăng nhập để gửi form -->
+            <p>Bạn chưa có tài khoản? <a href="../HTML/DangKy.html">Đăng Ký</a></p> <!-- Liên kết sang trang đăng ký nếu chưa có tài khoản -->
+        </form>
+    </div>
+
+<script>
+    // Hàm kiểm tra dữ liệu form
+    function validateForm(event) {
+        event.preventDefault(); // Ngăn hành vi mặc định của form (tải lại trang)
+        const email = document.getElementById('email').value; // Lấy giá trị email từ ô input
+        const password = document.getElementById('password').value; // Lấy giá trị mật khẩu từ ô input
+        if (email && password) { // Kiểm tra nếu cả email và mật khẩu đều đã nhập
+             alert('Đăng nhập thành công!'); // Hiển thị thông báo khi đăng nhập thành công
+             window.location.href="../HTML/TrangChu.html"; // Chuyển hướng sang trang chủ
+        } else {
+            alert('Vui lòng nhập đầy đủ thông tin!'); // Thông báo khi người dùng chưa nhập đủ thông tin
+        }
+    }
+
+    // Gán hàm xử lý cho form sau khi DOM đã load
+    document.addEventListener("DOMContentLoaded", function() {
+        const form = document.querySelector(".register-form"); // Lấy form đăng nhập thông qua class
+        form.addEventListener("submit", validateForm); // Gán hàm validateForm cho sự kiện submit của form
+    });
+</script>
+
+</body>
+</html>

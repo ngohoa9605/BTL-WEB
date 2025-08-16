@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8"> 
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Đăng ký</title> 
+    <link rel="stylesheet" href="../CSS/dangnhap.css"> 
+</head>
+<body>
+    <div class="container"> <!-- Thẻ div bao toàn bộ form đăng ký -->
+        <form class="register-form"> <!-- Form đăng ký, có class để dễ dàng truy vấn -->
+            <h2>ĐĂNG KÝ</h2> <!-- Tiêu đề của form -->
+            <input type="text" placeholder="Tên đăng nhập" id="name" required> <!-- Ô nhập tên đăng nhập, bắt buộc nhập -->
+            <input type="email" placeholder="Email" id="email" required> <!-- Ô nhập email, bắt buộc nhập -->
+            <input type="password" placeholder="Mật khẩu" id="password" required> <!-- Ô nhập mật khẩu, bắt buộc nhập -->
+            <button type="submit" id="button">Đăng Ký</button> <!-- Nút đăng ký để gửi form -->
+            <p>Đã có tài khoản? <a href="../HTML/DangNhap.html">Đăng nhập</a></p> <!-- Liên kết sang trang đăng nhập nếu đã có tài khoản -->
+        </form>
+    </div>
+
+<script>
+// Lấy phần tử form đăng ký qua class "register-form" và gán sự kiện 'submit'
+document.querySelector(".register-form").addEventListener("submit", function(e) {
+    e.preventDefault(); // Ngăn chặn hành vi mặc định của form (tải lại trang khi gửi)
+    alert("Bạn đã đăng ký thành công!"); // Hiển thị thông báo khi đăng ký thành công
+    window.location.href = "../HTML/TrangChu.html"; // Chuyển hướng sang trang chủ sau khi đăng ký thành công
+});
+</script>
+</body>
+</html>
